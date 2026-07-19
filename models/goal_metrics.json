@@ -1,0 +1,30 @@
+{
+  "home_goals": {
+    "mae": 1.001,
+    "rmse": 1.336
+  },
+  "away_goals": {
+    "mae": 0.8,
+    "rmse": 0.985
+  },
+  "train_set": "competitive (non-Friendly) 1998-2014",
+  "test_set": "FIFA World Cup 2018 + 2022",
+  "train_size": 10014,
+  "test_size": 136,
+  "model": "XGBoost count:poisson",
+  "features": [
+    "elo_diff",
+    "elo_diff_sq",
+    "home_elo_pre",
+    "away_elo_pre",
+    "form_winrate_diff",
+    "form_gd_diff",
+    "home_form_winrate",
+    "away_form_winrate",
+    "home_form_gd",
+    "away_form_gd",
+    "h2h_home_winrate",
+    "is_knockout"
+  ],
+  "note": "XGBoost count:poisson objective trained on all competitive international matches. Expected goals (lambda) are clipped to [0.05, 10.0] before Poisson PMF scoring."
+}

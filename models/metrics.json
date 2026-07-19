@@ -1,0 +1,35 @@
+{
+  "test_accuracy": 0.522,
+  "test_log_loss": 1.028,
+  "baseline_accuracy": 0.419,
+  "train_set": "FIFA World Cup 1998-2014",
+  "test_set": "FIFA World Cup 2018 + 2022",
+  "train_size": 320,
+  "test_size": 136,
+  "model": "Logistic Regression C=0.1",
+  "eval_features": [
+    "elo_diff",
+    "form_winrate_diff",
+    "form_gd_diff"
+  ],
+  "prod_features": [
+    "elo_diff",
+    "elo_diff_sq",
+    "home_elo_pre",
+    "away_elo_pre",
+    "form_winrate_diff",
+    "form_gd_diff",
+    "home_form_winrate",
+    "away_form_winrate",
+    "home_form_gd",
+    "away_form_gd",
+    "h2h_home_winrate",
+    "is_knockout"
+  ],
+  "classes": [
+    "Away Win",
+    "Draw",
+    "Home Win"
+  ],
+  "note": "The production model uses the full 12-feature set for richer team representations at inference time (Elo levels, individual form, H2H, is_knockout). Evaluation uses 3 features because the small WC training set (320 rows) overfits beyond 3 features."
+}

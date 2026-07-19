@@ -1,0 +1,49 @@
+Match Number,Date,Group/Stage,home_team,away_team,Home Win,Draw,Away Win,predicted_outcome,home_is_new_team,away_is_new_team,Venue,City
+1,2026-06-11,Group A,Mexico,South Africa,0.37,0.271,0.36,Home Win,False,False,Estadio Azteca,Mexico City
+2,2026-06-11,Group A,South Korea,Czech Republic,0.341,0.241,0.418,Away Win,False,False,Estadio Akron,Guadalajara
+3,2026-06-12,Group B,Canada,Bosnia and Herzegovina,0.25,0.256,0.494,Away Win,False,False,BMO Field,Toronto
+4,2026-06-12,Group D,United States,Paraguay,0.299,0.255,0.447,Away Win,False,False,SoFi Stadium,Los Angeles
+5,2026-06-13,Group C,Haiti,Scotland,0.268,0.246,0.487,Away Win,False,False,Gillette Stadium,Boston
+6,2026-06-13,Group D,Australia,Turkey,0.231,0.257,0.511,Away Win,False,False,BC Place,Vancouver
+7,2026-06-13,Group C,Brazil,Morocco,0.605,0.228,0.167,Home Win,False,False,MetLife Stadium,New York/New Jersey
+8,2026-06-13,Group B,Qatar,Switzerland,0.292,0.28,0.429,Away Win,False,False,Levi's Stadium,San Francisco Bay Area
+9,2026-06-14,Group E,Côte d'Ivoire,Ecuador,0.32,0.27,0.41,Away Win,False,False,Lincoln Financial Field,Philadelphia
+10,2026-06-14,Group E,Germany,Curaçao,0.602,0.235,0.163,Home Win,False,True,NRG Stadium,Houston
+11,2026-06-14,Group F,Netherlands,Japan,0.658,0.207,0.135,Home Win,False,False,AT&T Stadium,Dallas
+12,2026-06-14,Group F,Sweden,Tunisia,0.533,0.247,0.22,Home Win,False,False,Estadio BBVA,Monterrey
+13,2026-06-15,Group H,Saudi Arabia,Uruguay,0.224,0.239,0.537,Away Win,False,False,Hard Rock Stadium,Miami
+14,2026-06-15,Group H,Spain,Cape Verde,0.551,0.254,0.195,Home Win,False,True,Mercedes-Benz Stadium,Atlanta
+15,2026-06-15,Group G,Iran,New Zealand,0.347,0.262,0.391,Away Win,False,False,SoFi Stadium,Los Angeles
+16,2026-06-15,Group G,Belgium,Egypt,0.588,0.217,0.196,Home Win,False,False,Lumen Field,Seattle
+17,2026-06-16,Group I,France,Senegal,0.618,0.219,0.163,Home Win,False,False,MetLife Stadium,New York/New Jersey
+18,2026-06-16,Group I,Iraq,Norway,0.268,0.285,0.447,Away Win,False,False,Gillette Stadium,Boston
+19,2026-06-16,Group J,Argentina,Algeria,0.649,0.199,0.152,Home Win,False,False,Arrowhead Stadium,Kansas City
+20,2026-06-16,Group J,Austria,Jordan,0.413,0.267,0.32,Home Win,False,True,Levi's Stadium,San Francisco Bay Area
+21,2026-06-17,Group L,Ghana,Panama,0.497,0.247,0.256,Home Win,False,False,BMO Field,Toronto
+22,2026-06-17,Group L,England,Croatia,0.476,0.256,0.268,Home Win,False,False,AT&T Stadium,Dallas
+23,2026-06-17,Group K,Portugal,Congo DR,0.53,0.25,0.22,Home Win,False,True,NRG Stadium,Houston
+24,2026-06-17,Group K,Uzbekistan,Colombia,0.279,0.243,0.478,Away Win,True,False,Estadio Azteca,Mexico City
+25,2026-06-18,Group A,Czech Republic,South Africa,0.365,0.275,0.36,Home Win,False,False,Mercedes-Benz Stadium,Atlanta
+26,2026-06-18,Group B,Switzerland,Bosnia and Herzegovina,0.354,0.243,0.403,Away Win,False,False,SoFi Stadium,Los Angeles
+27,2026-06-18,Group B,Canada,Qatar,0.351,0.259,0.39,Away Win,False,False,BC Place,Vancouver
+28,2026-06-18,Group A,Mexico,South Korea,0.415,0.27,0.315,Home Win,False,False,Estadio Akron,Guadalajara
+29,2026-06-19,Group C,Brazil,Haiti,0.761,0.166,0.073,Home Win,False,False,Lincoln Financial Field,Philadelphia
+30,2026-06-19,Group C,Scotland,Morocco,0.297,0.264,0.439,Away Win,False,False,Gillette Stadium,Boston
+31,2026-06-19,Group D,Turkey,Paraguay,0.449,0.239,0.313,Home Win,False,False,Levi's Stadium,San Francisco Bay Area
+32,2026-06-19,Group D,United States,Australia,0.385,0.262,0.353,Home Win,False,False,Lumen Field,Seattle
+33,2026-06-20,Group E,Germany,Côte d'Ivoire,0.577,0.234,0.189,Home Win,False,False,BMO Field,Toronto
+34,2026-06-20,Group E,Ecuador,Curaçao,0.465,0.252,0.283,Home Win,False,True,Arrowhead Stadium,Kansas City
+35,2026-06-20,Group F,Netherlands,Sweden,0.572,0.232,0.195,Home Win,False,False,NRG Stadium,Houston
+36,2026-06-20,Group F,Tunisia,Japan,0.316,0.25,0.434,Away Win,False,False,Estadio BBVA,Monterrey
+37,2026-06-21,Group H,Uruguay,Cape Verde,0.453,0.257,0.29,Home Win,False,True,Hard Rock Stadium,Miami
+38,2026-06-21,Group H,Spain,Saudi Arabia,0.634,0.228,0.137,Home Win,False,False,Mercedes-Benz Stadium,Atlanta
+39,2026-06-21,Group G,Belgium,Iran,0.575,0.232,0.193,Home Win,False,False,SoFi Stadium,Los Angeles
+40,2026-06-21,Group G,New Zealand,Egypt,0.415,0.239,0.346,Home Win,False,False,BC Place,Vancouver
+41,2026-06-22,Group I,Norway,Senegal,0.385,0.255,0.36,Home Win,False,False,MetLife Stadium,New York/New Jersey
+42,2026-06-22,Group I,France,Iraq,0.716,0.17,0.114,Home Win,False,False,Lincoln Financial Field,Philadelphia
+43,2026-06-22,Group J,Argentina,Austria,0.601,0.216,0.183,Home Win,False,False,AT&T Stadium,Dallas
+44,2026-06-22,Group J,Jordan,Algeria,0.391,0.243,0.367,Home Win,True,False,Levi's Stadium,San Francisco Bay Area
+45,2026-06-23,Group L,England,Ghana,0.593,0.224,0.183,Home Win,False,False,Gillette Stadium,Boston
+46,2026-06-23,Group L,Panama,Croatia,0.176,0.238,0.586,Away Win,False,False,BMO Field,Toronto
+47,2026-06-23,Group K,Portugal,Uzbekistan,0.53,0.25,0.22,Home Win,False,True,NRG Stadium,Houston
+48,2026-06-23,Group K,Colombia,Congo DR,0.478,0.26,0.263,Home Win,False,True,Estadio Akron,Guadalajara
